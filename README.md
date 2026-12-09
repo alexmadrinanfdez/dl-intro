@@ -1,10 +1,10 @@
 # DL intro
 
-An introduction to deep learning, presented as a hands-on Jupyter notebook.
+An introduction to deep learning, presented as a collection of Jupyter notebooks.
 
 ## Contents
 
-The notebook introduces neural-network fundamentals, then explains and builds simple examples with different types of neural networks. Examples use TensorFlow and Keras.
+The notebooks introduce neural-network fundamentals, then explain and implement simple examples with different types of neural networks. Examples use TensorFlow and Keras.
 
 - Deep-learning, neural networks, and optimization.
 - Feed-forward neural networks.
@@ -14,31 +14,42 @@ The notebook introduces neural-network fundamentals, then explains and builds si
 
 ### Repository structure
 
-- [`dl-intro.ipynb`](dl-intro.ipynb) — explanations, code examples, and references.
-- [`img/`](img/) — diagrams used in the notebook.
+- `intro.ipynb` — introduction, concepts, and references.
+- `ffnn.ipynb` — feed-forward neural-network example.
+- `cnn.ipynb` — convolutional neural-network examples.
+- `rnn.ipynb` — recurrent neural-network and text-generation example.
+- `img/` — diagrams used in the notebooks.
 
 ### Reproducibility
 
-The notebook sets a random seed, but results may still vary across library versions, software, and hardware.
+The notebooks set a random seed, but results may still vary across library versions, software, and hardware.
 
 ## Quickstart
 
-Text and code live together in an interactive (Jupyter) notebook. You have different options to access the notebook.
+Text and code live together in interactive Jupyter notebooks. There are different options to access them.
 
 ### Google Colab
 
 [Google Colaboratory](https://colab.research.google.com/notebooks/intro.ipynb) is a hosted environment for python notebooks.
-[Open the notebook in Colab](https://colab.research.google.com/github/alexmadrinanfdez/dl-intro/blob/main/dl-intro.ipynb) to run it without installing dependencies locally.
+- [Open the introduction in Colab](https://colab.research.google.com/github/alexmadrinanfdez/dl-intro/blob/main/intro.ipynb)
+- [Open the FFNN notebook in Colab](https://colab.research.google.com/github/alexmadrinanfdez/dl-intro/blob/main/ffnn.ipynb)
+- [Open the CNN notebook in Colab](https://colab.research.google.com/github/alexmadrinanfdez/dl-intro/blob/main/cnn.ipynb)
+- [Open the RNN notebook in Colab](https://colab.research.google.com/github/alexmadrinanfdez/dl-intro/blob/main/rnn.ipynb)
 
 ### GitHub
 
-[View the rendered notebook on GitHub](dl-intro.ipynb) to read its explanations, code, and saved outputs without setting up a Python environment. Cells cannot be run from GitHub.
+GitHub renders Jupyter notebooks, including saved outputs. But code cells cannot be run.
+
+- [View the introduction on GitHub](intro.ipynb)
+- [View the FFNN notebook on GitHub](ffnn.ipynb)
+- [View the CNN notebook on GitHub](cnn.ipynb)
+- [View the RNN notebook on GitHub](rnn.ipynb)
 
 ### Local installation
 
-To run the notebook locally, Python and its dependencies need to be installed. Note there is no requirements file at this moment.
-Then launch JupyterLab and open the notebook:
+To run the notebooks locally, Python and their dependencies need to be installed.
+Then launch Jupyter and open a notebook (or open it on launch):
 
 ```bash
-jupyter notebook dl-intro.ipynb
+jupyter notebook [nn.ipynb]
 ```
