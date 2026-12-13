@@ -14,7 +14,7 @@ The notebooks introduce neural-network fundamentals, then explain and implement 
 
 ### Repository structure
 
-- `intro.ipynb` — introduction, concepts, and references.
+- [`intro.md`](intro.md) — introduction, concepts, and references.
 - `ffnn.ipynb` — feed-forward neural-network example.
 - `cnn.ipynb` — convolutional neural-network examples.
 - `rnn.ipynb` — recurrent neural-network and text-generation example.
@@ -22,7 +22,7 @@ The notebooks introduce neural-network fundamentals, then explain and implement 
 
 ### Reproducibility
 
-The notebooks set a random seed, but results may still vary across library versions, software, and hardware.
+A random generator provides a stream of random numbers. The notebooks fix their initial state via a *seed* to make the streams repeatable in the same software and hardware environment. But results may still vary across library versions or hardware.
 
 ## Quickstart
 
@@ -31,7 +31,6 @@ Text and code live together in interactive Jupyter notebooks. There are differen
 ### Google Colab
 
 [Google Colaboratory](https://colab.research.google.com/notebooks/intro.ipynb) is a hosted environment for python notebooks.
-- [Open the introduction in Colab](https://colab.research.google.com/github/alexmadrinanfdez/dl-intro/blob/main/intro.ipynb)
 - [Open the FFNN notebook in Colab](https://colab.research.google.com/github/alexmadrinanfdez/dl-intro/blob/main/ffnn.ipynb)
 - [Open the CNN notebook in Colab](https://colab.research.google.com/github/alexmadrinanfdez/dl-intro/blob/main/cnn.ipynb)
 - [Open the RNN notebook in Colab](https://colab.research.google.com/github/alexmadrinanfdez/dl-intro/blob/main/rnn.ipynb)
@@ -40,7 +39,6 @@ Text and code live together in interactive Jupyter notebooks. There are differen
 
 GitHub renders Jupyter notebooks, including saved outputs. But code cells cannot be run.
 
-- [View the introduction on GitHub](intro.ipynb)
 - [View the FFNN notebook on GitHub](ffnn.ipynb)
 - [View the CNN notebook on GitHub](cnn.ipynb)
 - [View the RNN notebook on GitHub](rnn.ipynb)
