@@ -14,7 +14,7 @@ The notebooks introduce neural-network fundamentals, then explain and implement 
 
 ### Repository structure
 
-- [`intro.md`](intro.md) — introduction, concepts, and references.
+- [`intro.md`](0-intro.md) — introduction, concepts, and references.
 - `ffnn.ipynb` — feed-forward neural-network example.
 - `cnn.ipynb` — convolutional neural-network examples.
 - `rnn.ipynb` — recurrent neural-network and text-generation example.
@@ -31,17 +31,17 @@ Text and code live together in interactive Jupyter notebooks. There are differen
 ### Google Colab
 
 [Google Colaboratory](https://colab.research.google.com/notebooks/intro.ipynb) is a hosted environment for python notebooks.
-- [Open the FFNN notebook in Colab](https://colab.research.google.com/github/alexmadrinanfdez/dl-intro/blob/main/ffnn.ipynb)
-- [Open the CNN notebook in Colab](https://colab.research.google.com/github/alexmadrinanfdez/dl-intro/blob/main/cnn.ipynb)
-- [Open the RNN notebook in Colab](https://colab.research.google.com/github/alexmadrinanfdez/dl-intro/blob/main/rnn.ipynb)
+- [Open the FFNN notebook in Colab](https://colab.research.google.com/github/alexmadrinanfdez/dl-intro/blob/main/1-ffnn.ipynb)
+- [Open the CNN notebook in Colab](https://colab.research.google.com/github/alexmadrinanfdez/dl-intro/blob/main/2-cnn.ipynb)
+- [Open the RNN notebook in Colab](https://colab.research.google.com/github/alexmadrinanfdez/dl-intro/blob/main/3-rnn.ipynb)
 
 ### GitHub
 
 GitHub renders Jupyter notebooks, including saved outputs. But code cells cannot be run.
 
-- [View the FFNN notebook on GitHub](ffnn.ipynb)
-- [View the CNN notebook on GitHub](cnn.ipynb)
-- [View the RNN notebook on GitHub](rnn.ipynb)
+- [View the FFNN notebook on GitHub](1-ffnn.ipynb)
+- [View the CNN notebook on GitHub](2-cnn.ipynb)
+- [View the RNN notebook on GitHub](3-rnn.ipynb)
 
 ### Local installation
 
