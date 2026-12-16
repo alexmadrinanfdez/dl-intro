@@ -45,9 +45,19 @@ GitHub renders Jupyter notebooks, including saved outputs. But code cells cannot
 
 ### Local installation
 
-To run the notebooks locally, Python and their dependencies need to be installed.
-Then launch Jupyter and open a notebook (or open it on launch):
+To run the notebooks locally, Python needs to be installed. To create a virtual environment and install the dependencies listed in `requirements.txt` one possibility is using `venv`:
 
 ```bash
+   python3 -m venv .venv
+   source .venv/bin/activate # Linux/MacOS
+   python -m pip install -r requirements.txt
+   ```
+
+Then open a notebook (or launch a local Jupyter server). Note only the kernel (`ipykernel` - for running the notebooks) is included in the listed dependencies. If needed, install the `notebook` package for rendering first:
+
+```bash
+python -m pip install notebook
 jupyter notebook [nn.ipynb]
 ```
+
+In either interface, choose the `.venv` kernel when prompted.
