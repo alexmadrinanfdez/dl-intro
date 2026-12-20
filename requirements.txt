@@ -1,18 +1,18 @@
 # Direct dependencies used by the notebooks.
 # Install with: python -m pip install -r requirements.txt
-# No versions are pinned; pip installs compatible releases and their dependencies.
+# Pinned versions were tested with Python 3.14.
 
 # Deep learning and numerical computing
-numpy
-tensorflow
-scikit-learn
+numpy==2.5.5
+tensorflow==2.22.0
+scikit-learn==1.10.0
 
 # Plotting
-matplotlib
-seaborn
+matplotlib==3.11.2
+seaborn==0.13.2
 
 # Image processing
-scikit-image
+scikit-image==0.26.0
 
 # Local notebook kernel (the notebook interface is installed separately)
-ipykernel
+ipykernel==7.4.0
